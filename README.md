@@ -7,10 +7,10 @@ Minha trajetória também inclui experiência em suporte de TI, atendimento a us
 
 
 ## Stack:
-• Mobile: Flutter, Dart.
-• Backend: Java, Spring Boot, PostgreSQL.
-• Web: HTML, CSS, JavaScript, Next.js.
-• Automação: Python.
+• Mobile: Flutter, Dart.  
+• Backend: Java, Spring Boot, PostgreSQL.  
+• Web: HTML, CSS, JavaScript, Next.js.  
+• Automação: Python.  
 
 
 Busco uma oportunidade CLT como desenvolvedor Flutter ou desenvolvedor Java (Spring Boot), em modelo presencial, híbrido ou remoto.
