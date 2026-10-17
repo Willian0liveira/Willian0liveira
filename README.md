@@ -13,10 +13,7 @@ Minha trajetória também inclui experiência em suporte de TI, atendimento a us
 • Automação: Python.  
 
 
-Busco uma oportunidade CLT como desenvolvedor Flutter ou desenvolvedor Java (Spring Boot), em modelo presencial, híbrido ou remoto.
-
-LinkedIn: https://linkedin.com/in/willian0liveira  
-Portfólio: https://wbytesistemas.com.br  
+Busco uma oportunidade como desenvolvedor Flutter ou desenvolvedor Java (Spring Boot), em modelo presencial, híbrido ou remoto. 
 
 ### Contato
-[Google Play](https://play.google.com/store/apps/dev?id=7894324634392948648&hl=pt_BR) | [Wbyte Sistemas](https://wbytesistemas.com.br) | [LinkedIn](https://linkedin.com/in/willian0liveira) | [Currículo](https://drive.google.com/uc?export=download&id=1Fv9g8UZQolekylyeUKw828kW6aUEB7_E)
+[Google Play](https://play.google.com/store/apps/dev?id=7894324634392948648&hl=pt_BR) | [Portfólio](https://wbytesistemas.com.br) | [LinkedIn](https://linkedin.com/in/willian0liveira) | [Currículo](https://drive.google.com/uc?export=download&id=1Fv9g8UZQolekylyeUKw828kW6aUEB7_E)
