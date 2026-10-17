@@ -6,7 +6,7 @@ Ao longo desse tempo já publiquei 6 aplicativos Flutter na Google Play, que som
 Minha trajetória também inclui experiência em suporte de TI, atendimento a usuários Windows e MacOS, manutenção de servidores Linux, administração e suporte de redes locais e remotas, além de atuação com e-commerce e mídias digitais. Essa experiência contribuiu para minha visão prática sobre usabilidade, resolução de problemas e necessidades dos usuários.
 
 
-## Stack:
+# Stack:
 • Mobile: Flutter, Dart.  
 • Backend: Java, Spring Boot, PostgreSQL.  
 • Web: HTML, CSS, JavaScript, Next.js.  
@@ -15,8 +15,8 @@ Minha trajetória também inclui experiência em suporte de TI, atendimento a us
 
 Busco uma oportunidade CLT como desenvolvedor Flutter ou desenvolvedor Java (Spring Boot), em modelo presencial, híbrido ou remoto.
 
-LinkedIn: https://linkedin.com/in/willian0liveira
-Portfólio: https://wbytesistemas.com.br
+LinkedIn: https://linkedin.com/in/willian0liveira  
+Portfólio: https://wbytesistemas.com.br  
 
-## Contato
+# Contato
 [Google Play](https://play.google.com/store/apps/dev?id=7894324634392948648&hl=pt_BR) | [Wbyte Sistemas](https://wbytesistemas.com.br) | [LinkedIn](https://linkedin.com/in/willian0liveira) | [Currículo](https://drive.google.com/uc?export=download&id=1Fv9g8UZQolekylyeUKw828kW6aUEB7_E)
