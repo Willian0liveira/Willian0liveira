@@ -16,4 +16,4 @@ Minha trajetória também inclui experiência em suporte de TI, atendimento a us
 Busco uma oportunidade como desenvolvedor Flutter ou desenvolvedor Java (Spring Boot), em modelo presencial, híbrido ou remoto. 
 
 ### Contato
-[Google Play](https://play.google.com/store/apps/dev?id=7894324634392948648&hl=pt_BR) | [Microsoft Store](https://apps.microsoft.com/search/publisher?name=Wbyte+Sistemas&hl=pt-BR&gl=BR) | [Portfólio](https://wbytesistemas.com.br) | [LinkedIn](https://linkedin.com/in/willian0liveira) | [Currículo](https://drive.google.com/uc?export=download&id=1Fv9g8UZQolekylyeUKw828kW6aUEB7_E)
+[Google Play](https://play.google.com/store/apps/dev?id=7894324634392948648&hl=pt_BR) | [Microsoft Store](https://apps.microsoft.com/search/publisher?name=Wbyte+Sistemas&hl=pt-BR&gl=BR) | [Portfólio](https://wbytesistemas.com.br) | [LinkedIn](https://linkedin.com/in/willian0liveira) | [Currículo](https://drive.google.com/uc?export=download&id=1DGoTqBVI_3a-ux2tJVCXQusVFh_5Kkyj)
